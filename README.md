@@ -75,18 +75,6 @@ Sistema desenvolvido com foco em segurança da informação, criptografia e prot
 
 ---
 
-# 📊 Estatísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=thiiigomes&show_icons=true&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiiigomes&layout=compact&hide_border=true"/>
-
-</div>
-
----
-
 # 🎯 Objetivo
 
 Busco uma oportunidade como Desenvolvedor Back-end ou Full Stack, onde eu possa aplicar meus conhecimentos, aprender com profissionais experientes e contribuir para o desenvolvimento de soluções de qualidade.
@@ -95,7 +83,7 @@ Busco uma oportunidade como Desenvolvedor Back-end ou Full Stack, onde eu possa 
 
 # 📫 Contato
 
-- 📧 **E-mail:** 3trium.dev@gmail.com
+- 📧 **E-mail:** tgm.gmagalhaes@gmail.com
 - 💼 **LinkedIn:** https://www.linkedin.com/in/thiiigomes/
 - 💻 **GitHub:** https://github.com/thiiigomes
 
