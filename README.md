@@ -1,98 +1,126 @@
+
 <div align="center">
 
-# Thiago Gomes 
+# Thiago Gomes Magalhães
 
-### Desenvolvedor Back-end 
+### IT Professional | Software Development | Automation
 
-Estudante de **Análise e Desenvolvimento de Sistemas** apaixonado por criar aplicações web, resolver problemas e desenvolver soluções organizadas e escaláveis.
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiiigomes/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thiiigomes)
+<p>
+  <a href="https://www.linkedin.com/in/thiiigomes/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/thiiigomes">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-# 👨‍💻 Sobre mim
+## `> Sobre mim`
 
-Atualmente atuo como **Técnico em Informática**, participando do atendimento a clientes, análise de necessidades, documentação técnica e suporte a sistemas.
+Profissional de Tecnologia da Informação com experiência em suporte técnico, infraestrutura, sistemas, hardware, software e atendimento a usuários.
 
-Além da experiência prática na área de TI, desenvolvo projetos focados em **Python**, **Flask** e **MySQL**, sempre buscando escrever código limpo, organizado e bem documentado.
+Atualmente direcionando minha trajetória para **Desenvolvimento de Software**, com foco na construção de aplicações, APIs, integrações e automações.
 
-Meu objetivo é iniciar minha carreira como **Desenvolvedor Back-end**, contribuindo para projetos reais enquanto continuo evoluindo tecnicamente.
+Tenho interesse em transformar problemas em soluções tecnológicas, utilizando código, organização, boas práticas e ferramentas modernas.
 
----
-
-# 🚀 Tecnologias
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,flask,mysql,java,html,css,bootstrap,git,github,vscode"/>
-
-</p>
+- 💻 Desenvolvimento de aplicações e sistemas
+- ⚙️ Automação de processos
+- 🔌 APIs REST e integrações
+- 🧠 Inteligência Artificial aplicada à tecnologia
+- 📚 Aprendizado contínuo em Engenharia de Software
 
 ---
 
-# 📌 Projetos em Destaque
-
-## 🎫 Ticket Workflow
-
-Sistema completo para gerenciamento de chamados técnicos.
-
-**Principais funcionalidades**
-
-- Autenticação de usuários
-- Abertura de chamados
-- Controle de prioridades
-- Histórico de atendimentos
-- Comentários
-- Dashboard administrativo
-
----
-
-## 🎓 Sistema Acadêmico com IA
-
-Projeto colaborativo desenvolvido para gerenciamento acadêmico com apoio de Inteligência Artificial.
-
----
-
-## 🔒 Plataforma de Educação Digital Segura
-
-Sistema desenvolvido com foco em segurança da informação, criptografia e proteção de dados utilizando Python.
-
----
-
-# 📚 Atualmente estudando
-
-- APIs REST
-- Flask
-- MySQL
-- Java
-- Arquitetura de Software
-- Boas práticas de desenvolvimento
-
----
-
-# 🎯 Objetivo
-
-Busco uma oportunidade como Desenvolvedor Back-end ou Full Stack, onde eu possa aplicar meus conhecimentos, aprender com profissionais experientes e contribuir para o desenvolvimento de soluções de qualidade.
-
----
-
-# 📫 Contato
-
-- 📧 **E-mail:** tgm.gmagalhaes@gmail.com
-- 💼 **LinkedIn:** https://www.linkedin.com/in/thiiigomes/
-- 💻 **GitHub:** https://github.com/thiiigomes
-
----
+## `> Tech Stack`
 
 <div align="center">
 
-### "Grandes sistemas são construídos com organização, dedicação e aprendizado contínuo."
+<img src="https://skillicons.dev/icons?i=python,c,cs,java,dotnet,html,css,mysql,git,github,vscode&perline=6" />
 
-⭐ Obrigado pela visita ao meu perfil!
+</div>
+
+### Tecnologias e ferramentas
+
+- **Languages:** Python, C, C#, Java
+- **Backend:** Flask, ASP.NET Core, APIs REST
+- **Database:** MySQL, SQL Server
+- **Web:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** AI, Automation, Software Engineering
+
+---
+
+## `> Featured Projects`
+
+### ☕ Slow Coffee
+Sistema de gerenciamento para cafeteria, com funcionalidades de produtos, clientes, pedidos, estoque e indicadores.
+
+`C#` `ASP.NET Core MVC` `Entity Framework Core` `MySQL`
+
+---
+
+### 🤖 OperAI
+Projeto voltado à automação inteligente de processos, integração de eventos e análise de informações utilizando inteligência artificial.
+
+`Python` `FastAPI` `APIs` `Automation` `AI`
+
+---
+
+### 🎫 Ticket Workflow
+Sistema de gerenciamento de chamados técnicos com controle de prioridades, histórico, organização de filas e fluxo de atendimento.
+
+`Python` `Flask` `MySQL`
+
+---
+
+### 🎓 Sistema Acadêmico com IA
+Projeto colaborativo para gerenciamento acadêmico, com recursos de organização de dados e apoio de inteligência artificial.
+
+`C` `Python` `AI`
+
+---
+
+## `> GitHub Analytics`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=thiiigomes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiiigomes&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## `> Contribution Graph`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thiiigomes&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+## `> Connect`
+
+<div align="center">
+
+<a href="mailto:tgm.gmagalhaes@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/thiiigomes/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+<div align="center">
+
+### Building. Automating. Evolving.
 
 </div>
