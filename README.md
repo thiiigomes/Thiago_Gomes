@@ -1,18 +1,20 @@
 
 <div align="center">
 
-# Thiago Gomes Magalhães
+# THIAGO GOMES MAGALHÃES
 
-### IT Professional | Software Development | Automation
+### Software Development | IT Infrastructure | Automation | AI
 
-<p>
-  <a href="https://www.linkedin.com/in/thiiigomes/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/thiiigomes">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+Desenvolvimento de software, automação de processos e soluções tecnológicas.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/thiiigomes/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://github.com/thiiigomes">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
@@ -20,17 +22,18 @@
 
 ## `> Sobre mim`
 
-Profissional de Tecnologia da Informação com experiência em suporte técnico, infraestrutura, sistemas, hardware, software e atendimento a usuários.
+Profissional de Tecnologia da Informação com **7 anos de experiência**, atuando em suporte técnico, infraestrutura, sistemas e atendimento a usuários.
 
-Atualmente direcionando minha trajetória para **Desenvolvimento de Software**, com foco na construção de aplicações, APIs, integrações e automações.
+Atualmente direciono minha trajetória para **Desenvolvimento de Software e Engenharia de Software**, com foco na construção de aplicações, APIs, integrações e automações.
 
-Tenho interesse em transformar problemas em soluções tecnológicas, utilizando código, organização, boas práticas e ferramentas modernas.
+Tenho interesse em desenvolver soluções que conectem tecnologia, eficiência operacional e inteligência artificial.
 
-- 💻 Desenvolvimento de aplicações e sistemas
-- ⚙️ Automação de processos
-- 🔌 APIs REST e integrações
-- 🧠 Inteligência Artificial aplicada à tecnologia
-- 📚 Aprendizado contínuo em Engenharia de Software
+- Desenvolvimento de aplicações e sistemas web
+- APIs REST e integrações entre sistemas
+- Automação de processos e tarefas
+- Banco de dados e modelagem de informações
+- Inteligência Artificial aplicada à tecnologia
+- Infraestrutura, suporte e resolução de problemas
 
 ---
 
@@ -38,48 +41,43 @@ Tenho interesse em transformar problemas em soluções tecnológicas, utilizando
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cs,java,dotnet,html,css,mysql,git,github,vscode&perline=6" />
+### Linguagens
+<img src="https://skillicons.dev/icons?i=python,c,cs,java" />
+
+### Desenvolvimento Web
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,dotnet,flask,fastapi" />
+
+### Banco de Dados
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+
+### Ferramentas e Tecnologias
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,postman" />
 
 </div>
-
-### Tecnologias e ferramentas
-
-- **Languages:** Python, C, C#, Java
-- **Backend:** Flask, ASP.NET Core, APIs REST
-- **Database:** MySQL, SQL Server
-- **Web:** HTML, CSS
-- **Tools:** Git, GitHub, VS Code
-- **Interests:** AI, Automation, Software Engineering
 
 ---
 
 ## `> Featured Projects`
 
-### ☕ Slow Coffee
-Sistema de gerenciamento para cafeteria, com funcionalidades de produtos, clientes, pedidos, estoque e indicadores.
+### ☕ Slow Coffee — Sistema de Gestão
+Plataforma de gestão para cafeteria, com controle de produtos, clientes, pedidos, estoque e indicadores.
 
-`C#` `ASP.NET Core MVC` `Entity Framework Core` `MySQL`
+**Tecnologias:** C# | .NET 8 | ASP.NET Core MVC | Entity Framework Core | MySQL | REST API
 
----
+### 🤖 OperAI — Automação Inteligente
+Projeto voltado à automação de processos e análise de eventos, utilizando serviços e integrações.
 
-### 🤖 OperAI
-Projeto voltado à automação inteligente de processos, integração de eventos e análise de informações utilizando inteligência artificial.
+**Tecnologias:** Python | FastAPI | MySQL | Inteligência Artificial
 
-`Python` `FastAPI` `APIs` `Automation` `AI`
+### 🎫 Ticket Workflow — Gestão de Chamados
+Sistema de gerenciamento de chamados técnicos, com controle de prioridades, filas, responsáveis e histórico de atendimento.
 
----
+**Tecnologias:** Python | Flask | MySQL
 
-### 🎫 Ticket Workflow
-Sistema de gerenciamento de chamados técnicos com controle de prioridades, histórico, organização de filas e fluxo de atendimento.
+### 🧠 Sistema Acadêmico com IA
+Sistema acadêmico colaborativo com gerenciamento de turmas, alunos, aulas e atividades, incluindo recursos de recomendação com IA.
 
-`Python` `Flask` `MySQL`
-
----
-
-### 🎓 Sistema Acadêmico com IA
-Projeto colaborativo para gerenciamento acadêmico, com recursos de organização de dados e apoio de inteligência artificial.
-
-`C` `Python` `AI`
+**Tecnologias:** C | Python
 
 ---
 
@@ -87,51 +85,26 @@ Projeto colaborativo para gerenciamento acadêmico, com recursos de organizaçã
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thiiigomes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=thiiigomes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiiigomes&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## `> Contribution Graph`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thiiigomes&theme=tokyo-night&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiiigomes&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## `> Connect`
+## `> Contribution Activity`
 
 <div align="center">
 
-<a href="mailto:tgm.gmagalhaes@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/thiiigomes/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://raw.githubusercontent.com/thiiigomes/Thiago_Gomes/refs/heads/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
 
 </div>
+
+---
 
 <div align="center">
 
-### Building. Automating. Evolving.
+### "Building solutions. Automating processes. Creating impact."
 
-</div>
-
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/thiiigomes/Thiago_Gomes/refs/heads/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%">
-</div>
-
-
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thiiigomes/thiiigomes/output/github-contribution-grid-snake.svg">
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/thiiigomes/thiiigomes/output/github-contribution-grid-snake.svg">
-  </picture>
 </div>
