@@ -57,27 +57,53 @@ Tenho interesse em desenvolver soluções que conectem tecnologia, eficiência o
 
 ---
 
+
 ## `> Featured Projects`
+
+<div align="center">
+
+<a href="https://github.com/thiiigomes/SlowCoffee">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thiiigomes&repo=SlowCoffee&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/thiiigomes/TicketWorkFlow">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thiiigomes&repo=TicketWorkFlow&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/thiiigomes/sistema-academico-ia">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thiiigomes&repo=sistema-academico-ia&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
 
 ### ☕ Slow Coffee — Sistema de Gestão
 Plataforma de gestão para cafeteria, com controle de produtos, clientes, pedidos, estoque e indicadores.
 
 **Tecnologias:** C# | .NET 8 | ASP.NET Core MVC | Entity Framework Core | MySQL | REST API
 
-### 🤖 OperAI — Automação Inteligente
-Projeto voltado à automação de processos e análise de eventos, utilizando serviços e integrações.
-
-**Tecnologias:** Python | FastAPI | MySQL | Inteligência Artificial
+[Ver repositório →](https://github.com/thiiigomes/SlowCoffee)
 
 ### 🎫 Ticket Workflow — Gestão de Chamados
 Sistema de gerenciamento de chamados técnicos, com controle de prioridades, filas, responsáveis e histórico de atendimento.
 
 **Tecnologias:** Python | Flask | MySQL
 
+[Ver repositório →](https://github.com/thiiigomes/TicketWorkFlow)
+
 ### 🧠 Sistema Acadêmico com IA
-Sistema acadêmico colaborativo com gerenciamento de turmas, alunos, aulas e atividades, incluindo recursos de recomendação com IA.
+Sistema acadêmico colaborativo para gerenciamento de turmas, alunos, aulas e atividades, com recursos de recomendação apoiados por IA.
 
 **Tecnologias:** C | Python
+
+[Ver repositório →](https://github.com/thiiigomes/sistema-academico-ia)
+
+### 🤖 OperAI — Automação Inteligente
+Projeto em desenvolvimento para automação de processos e análise de eventos, com integração entre serviços.
+
+**Tecnologias:** Python | FastAPI | MySQL | Inteligência Artificial
+
+<sub>Projeto em desenvolvimento — repositório ainda não publicado.</sub>
+
 
 ---
 
